@@ -1,0 +1,12 @@
+{
+    "testuser": {
+        "salt": "d63a55b4736d919e54a25c005d8f678d",
+        "hash": "ed2bb0119a3b3ef333ea348397306d5d1d3344a68502370ae83e6c1fd79611dd",
+        "created_at": 1782770709.4245439
+    },
+    "blessing": {
+        "salt": "bf9c815d0f1003951af67fae6ad219c7",
+        "hash": "bfc6dedcfcac968a0058d28952354b2940663480f0b68ff2863c1e4139a239fb",
+        "created_at": 1782771293.4785566
+    }
+}
