@@ -178,7 +178,8 @@ class AuthenticatorApp(ctk.CTk):
         
         self.title("Aether Authenticator Studio")
         self.geometry("640x580")
-        self.resizable(False, False)
+        self.resizable(True, True)
+        self.minsize(580, 500)
         
         self.current_user = None
         self.totp_loop_running = False
@@ -352,11 +353,10 @@ class AuthenticatorApp(ctk.CTk):
             input_frame,
             textvariable=self.test_password_var,
             placeholder_text="Enter password here...",
-            width=420,
             show="*",  # BUG FIX: must set initial show state so toggle works correctly
             font=ctk.CTkFont(size=14)
         )
-        self.analyzer_entry.pack(side="left", padx=(0, 10))
+        self.analyzer_entry.pack(side="left", fill="x", expand=True, padx=(0, 10))
         
         def toggle_pass_visibility():
             if self.analyzer_entry.cget("show") == "*":
@@ -552,10 +552,9 @@ class AuthenticatorApp(ctk.CTk):
             secret_frame, 
             textvariable=self.totp_secret_var, 
             placeholder_text="Enter Base32 secret key...", 
-            width=330,
             font=ctk.CTkFont(size=12)
         )
-        self.secret_entry.pack(side="left", padx=(0, 10))
+        self.secret_entry.pack(side="left", fill="x", expand=True, padx=(0, 10))
         
         def generate_mock_secret():
             # A standard 16-character Base32 secret
